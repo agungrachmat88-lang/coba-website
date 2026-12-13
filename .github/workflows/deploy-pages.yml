@@ -1,4 +1,5 @@
 name: Deploy Jurnal UNBAN Preview to GitHub Pages
+# Fresh full-run deployment; artifact upload and publish must occur in the same run attempt.
 
 on:
   push:
